@@ -238,5 +238,5 @@ I care most about platforms that are **reproducible, observable and recoverable*
 </div>
 
 <div align="center">
-<sub><i>Open to roles in cloud architecture, platform engineering, SRE and telecom network engineering.</i></sub>
+<sub><i>Ready to build, automate, and explore what’s next across cloud, Kubernetes, and telecom.</i></sub>
 </div>
