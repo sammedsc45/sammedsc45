@@ -7,7 +7,10 @@
 </div>
 
 <!--Header-->
-# <img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> ʜᴇʏ ᴛʜᴇʀᴇ! ɪ'ᴍ ꜱᴀᴍᴍᴇᴅ!
+<h1 align="center">Sammed Chougule</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/CLOUD%20INFRASTRUCTURE-DEVOPS%20%7C%20SRE%20%7C%205G-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Cloud Infrastructure | DevOps | SRE | 5G">
+</p>
 
 <h2>
   <img src="https://komarev.com/ghpvc/?username=sammedsc45&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="sammedsc45" style="height:21px;">
