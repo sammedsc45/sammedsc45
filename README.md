@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/SAMMED-CHOUGULE-58A6FF?style=for-the-badge&labelColor=0d1117&logo=kubernetes&logoColor=326CE5" alt="Sammed Chougule" height="60">
+<h1 align="center">Sammed Chougule</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=900&height=60&lines=Cloud+%26+Platform+Engineer;Kubernetes+%C2%B7+Talos+%C2%B7+Cilium+%C2%B7+AWS;Hybrid+cloud+to+edge+to+5G;Zero+Trust+%C2%B7+DevSecOps+%C2%B7+Automation" alt="Cloud and Platform Engineer. Kubernetes, Talos, Cilium, AWS. Hybrid cloud to edge to 5G. Zero Trust, DevSecOps, Automation.">
 
