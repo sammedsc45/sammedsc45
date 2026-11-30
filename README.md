@@ -1,259 +1,242 @@
-<!--Banner-->
-![Sammed Chougule Banner Image](https://github.com/sammedsc45/sammedsc45/blob/main/Sam_Banner.png)
-
-<!--Night Owl image-->
-<div>
-  <img align="right" width="40%" src="https://owlbertsio-resized.s3.amazonaws.com/Popper.psd.full.png">
-</div>
-
-<!--Header-->
-<h1 align="center">Sammed Chougule</h1>
-<p align="center">
-  <img src="https://img.shields.io/badge/CLOUD%20INFRASTRUCTURE-DEVOPS%20%7C%20SRE%20%7C%205G-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Cloud Infrastructure | DevOps | SRE | 5G">
-</p>
-
-<h2>
-  <img src="https://komarev.com/ghpvc/?username=sammedsc45&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="sammedsc45" style="height:21px;">
-</h2>
-
-*Cloud Infrastructure Engineer | DevOps & SRE Specialist | 5G/4G Network Architect*
-<br />
-
-<!--Intro-->
-<p align="left">
-Welcome to my GitHub! I'm a <strong>Cloud-native Engineer</strong> at <strong>Tata Elxsi</strong>, focused on building secure and reliable telecom and cloud platforms. I specialize in <strong>5G Core Networks</strong>, <strong>Kubernetes/OpenShift/OpenStack</strong>, <strong>Zero Trust Security</strong>, and <strong>Infrastructure Automation</strong> — bridging cloud infrastructure and modern networking paradigms. I thrive on solving complex distributed systems problems and automating everything from bare-metal provisioning to 5G PDU session validation.
-</p>
-
-- 🌱 **Learning**: Deepening expertise in **AWS certifications (SAA, Developer Associate)**, **Kubernetes advanced patterns (CKA, CKAD)**, **5G RAN architecture**, and **Model Context Protocol with AI/LLM integration**
-- 🚀 **Working On**: **Kubernetes cluster automation** (bare-metal to cluster via single CLI), **OpenStack deployments**, **4G/5G network simulation labs**, and IaC projects using **Terraform & Ansible**
-- 💞️ **Collaborate With Me**: Open to collaborating on cloud migration strategies, infrastructure automation, 5G testbed development, and open-source networking projects
-- 🎯 **Aspiring**: To architect enterprise-grade cloud infrastructures and contribute to next-generation telecom networks
-- 📧 **Reach Out**: [sammedchougule321@gmail.com](mailto:sammedchougule321@gmail.com)
-
-<br />
-
----
-
-<details>
-<summary><h2> <img align="center" src="https://github.com/ParthJohri/ParthJohri/blob/readME/icons/about.png" width="37"/> Resume</h2></summary>
-
-<details>
-<summary><h4> <img align="center" src="https://github.com/ParthJohri/ParthJohri/blob/readME/icons/academics.gif" width="29"/> Academics</h4></summary>
-
-<span><img src="https://img.shields.io/badge/B.E.-Computer_Science_Engineering-1877F2?style=for-the-badge"></span>
-<span><img src="https://img.shields.io/badge/Institution-DSATM_Bengaluru-343434?style=for-the-badge"></span>
-<span><img src="https://img.shields.io/badge/GPA-7.99/10.0-EFEEE9?style=for-the-badge"></span>
-<span><img src="https://img.shields.io/badge/Year-2020–2024-6e40c9?style=for-the-badge"></span>
-
-</details>
-
-<details>
-<summary><h4> <img align="center" src="https://github.com/ParthJohri/ParthJohri/blob/readME/icons/experience.gif" width="29"/> Experience</h4></summary>
-
-- **Engineer** at **Tata Elxsi** (Bengaluru) | Dec 2024 – Present
-  - Led VMware-to-AWS migration of a 5G Core Open5GS environment using AWS MGN — zero-downtime cutover, **92% infrastructure cost reduction**.
-  - Deployed production OpenStack (Canonical Sunbeam) — Kubernetes control plane + bare-metal compute + Ceph + OVN SDN.
-  - Designed a **Zero Trust architecture** using Cilium, SPIRE, mTLS, and cryptographic workload identity with Hubble observability.
-  - Built automated monitoring and self-healing for **20+ OpenStack services** with health checks and cooldown logic.
-  - Deployed multiple 5G core stacks (Open5GS, OAI, Free5GC) on Kubernetes and OpenShift; validated PDU sessions with UERANSIM, Keysight, and srsRAN.
-  - Engineered a centralized RBAC audit platform using Flask, MongoDB, Airflow, and Kafka for real-time security alerting.
-  - Partnered with IBM team on VMware-to-OpenStack migration via Concert workflows and HCM gateway.
-  - Executed secure VMware-to-AWS migrations using AWS MGN + OpenVPN; collaborated with SustainX DevOps team on AWS Cloud deployments.
-
-</details>
-
-<details>
-<summary><h4> <img align="center" src="https://github.com/ParthJohri/ParthJohri/blob/readME/icons/techstack.gif" width="29"/> Tech Stack</h4></summary>
-
-#### Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
-
-#### Cloud & Platform
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Podman](https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white)
-![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-
-#### Networking & Telecom
-![Cilium](https://img.shields.io/badge/Cilium-F8C517?style=for-the-badge&logo=cilium&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![OpenVPN](https://img.shields.io/badge/OpenVPN-EA7E20?style=for-the-badge&logo=openvpn&logoColor=white)
-
-#### Backend & Data
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
-
-#### DevOps & Observability
-![ArgoCD](https://img.shields.io/badge/Argo%20CD-1e0477?style=for-the-badge&logo=argo&logoColor=#d16c06)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</details>
-
-<details>
-<summary><h4> <img align="center" src="https://github.com/ParthJohri/ParthJohri/blob/readME/icons/projects.gif" width="29"/> Projects</h4></summary>
-
-#### [Kubernetes Cluster Automation](https://github.com/sammedsc45)
-<span>
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white">
-<img src="https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white">
-<img src="https://img.shields.io/badge/Cilium-F8C517?style=for-the-badge&logo=cilium&logoColor=black">
-<img src="https://img.shields.io/badge/Argo%20CD-1e0477?style=for-the-badge&logo=argo&logoColor=white">
-<img src="https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white">
-</span>
-
-- Installer-style automation turning bare-metal or VM nodes into a fully working Kubernetes cluster via a **single CLI** (install / deploy / verify / reset).
-- End-to-end bootstrap pipeline: node prep → control plane init → worker join → kubeconfig handoff → add-ons (Cilium, Argo CD, metrics-server, Gateway API, L2 LB IP pools).
-- Preflight checks for SSH, CPU/RAM, swap, port 6443 — clear green/not-green install summary. Secrets written to gitignored `.secrets/` — never logged.
-
-#### [Centralized RBAC Security Auditing Platform](https://github.com/sammedsc45)
-<span>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-<img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white">
-<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white">
-<img src="https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka">
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-</span>
-
-- Enterprise RBAC auditing platform with Keycloak OIDC/JWT, RESTful audit APIs wired into an API Gateway.
-- Airflow DAGs for automated compliance checks; Kafka for real-time breach alerting decoupled from detection logic.
-
-#### [Open5GS 5G Core Deployments](https://github.com/sammedsc45)
-<span>
-<img src="https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white">
-<img src="https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white">
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
-</span>
-
-- Deployed Open5GS 2.7.2 5G SA core from source — all NFs (AMF, SMF, UPF, AUSF, UDM, UDR, NRF, PCF) + MongoDB + WebUI.
-- Validated end-to-end PDU sessions with UERANSIM; deployed Open5GS, OAI, Free5GC on Kubernetes/OpenShift clusters tested with Keysight and srsRAN.
-
-#### [OpenStack Cloud Infrastructure](https://github.com/sammedsc45)
-<span>
-<img src="https://img.shields.io/badge/OpenStack-ED1944?style=for-the-badge&logo=openstack&logoColor=white">
-<img src="https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-</span>
-
-- Production-grade OpenStack via Canonical Sunbeam — Kubernetes control plane + bare-metal compute, Ceph distributed storage, OVN SDN.
-- Automated monitoring and self-healing for **20+ services**; troubleshot DNS/cross-model communication between K8s and bare-metal nodes.
-
-#### [Weekly Telecom Churn Detection System](https://github.com/sammedsc45)
-<span>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
-<img src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white">
-<img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white">
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
-<img src="https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white">
-</span>
-
-- Churn prediction engine orchestrated via Airflow, Flask REST API + UI using a custom scoring algorithm. Containerized with Nginx reverse proxy and systemd for production reliability.
-
-#### [Decentralized Voting System](https://github.com/sammedsc45)
-<span>
-<img src="https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white">
-<img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white">
-<img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-<img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white">
-</span>
-
-- Secure decentralized voting platform with Solidity smart contracts for vote integrity and voter authentication. MongoDB for off-chain data, wired via Web3.js.
-
-#### [Multi-Threaded Client–Server Chat App](https://github.com/sammedsc45)
-<span>
-<img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-</span>
-
-- High-performance Linux chat server in C — POSIX threads, Berkeley sockets, thread pools for concurrent clients. Race conditions debugged with GDB and Valgrind. Deployed as a systemd service.
-
-</details>
-
-</details>
-
----
-
-<h2 align="center">💻 Tᴇᴄʜ Sᴛᴀᴄᴋ & Pʀᴏғᴇꜱꜱɪᴏɴᴀʟ Sᴋɪʟʟꜱ</h2>
-
-<p align="center">
-  <img width="620px" src="https://skillicons.dev/icons?i=aws,kubernetes,docker,python,go,bash,terraform,ansible,git,linux,flask,mongodb,postgres,redis,kafka&perline=15"/>
-</p>
-
----
-
-## <img align="center" src="https://github.com/ParthJohri/ParthJohri/blob/readME/icons/stats.gif" width="32"/> GitHub Stats
-
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=sammedsc45&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=sammedsc45&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sammedsc45&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="https://img.shields.io/badge/SAMMED-CHOUGULE-58A6FF?style=for-the-badge&labelColor=0d1117&logo=kubernetes&logoColor=326CE5" alt="Sammed Chougule" height="60">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=900&height=60&lines=Cloud+%26+Platform+Engineer;Kubernetes+%C2%B7+Talos+%C2%B7+Cilium+%C2%B7+AWS;Hybrid+cloud+to+edge+to+5G;Zero+Trust+%C2%B7+DevSecOps+%C2%B7+Automation" alt="Cloud and Platform Engineer. Kubernetes, Talos, Cilium, AWS. Hybrid cloud to edge to 5G. Zero Trust, DevSecOps, Automation.">
+
+<br>
+
+<img src="https://img.shields.io/badge/Bengaluru%2C_India-238636?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India">
+<img src="https://img.shields.io/badge/Open_to_remote-8957e5?style=for-the-badge" alt="Open to remote">
 
 </div>
 
----
-
-## 🏅 Certifications
+<br>
 
 <div align="center">
-
-<span><img src="https://img.shields.io/badge/AWS-Cloud_Practitioner_2025-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Docker-Foundations_Professional-2496ED?style=for-the-badge&logo=docker&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Kubernetes-KodeKloud-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Cisco-Networking_Fundamentals-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Linux-Shell_Scripting-FCC624?style=for-the-badge&logo=linux&logoColor=black"></span>
-<span><img src="https://img.shields.io/badge/Infosys-Cyber_Security_Foundation-007CC3?style=for-the-badge&logo=infosys&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/Java-OOP_Programming-ED8B00?style=for-the-badge&logo=java&logoColor=white"></span>
-<span><img src="https://img.shields.io/badge/HPE-Software_Engineering_Simulation-00B388?style=for-the-badge&logo=hewlett-packard-enterprise&logoColor=white"></span>
-
+<img src="https://img.shields.io/badge/ABOUT-1f6feb?style=for-the-badge" alt="About">
 </div>
 
----
+I design and run **Kubernetes platforms that span AWS, OpenStack, bare metal and telecom networks**. My recent work covers Talos-based cluster lifecycle, cross-account AWS networking, Zero Trust workload identity with Cilium and SPIRE, and debugging distributed systems from the kernel up.
 
-<h3 align="center">🤝 Lᴇᴛ'ꜱ Cᴏɴɴᴇᴄᴛ!</h3>
+I care most about platforms that are **reproducible, observable and recoverable**: every cluster I build can be rebuilt from scratch, and the rebuild is measured.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/sammed-chougule" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  &nbsp;
-  <a href="https://x.com/adevopsboy" target="blank">
-    <img src="https://img.shields.io/badge/Twitter/X-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter/X">
-  </a>
-  &nbsp;
-  <a href="https://github.com/sammedsc45" target="blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  &nbsp;
-  <a href="mailto:sammedchougule321@gmail.com" target="blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</p>
+**Currently:** automating cluster bring-up from bare metal or VMs to a working cluster, building OpenStack deployments and 4G/5G simulation labs, and writing infrastructure as code with Terraform, Pulumi and Ansible.
 
----
-
-<p align="center"><i>Open to exciting opportunities in Cloud Architecture, DevOps, and 5G Network Engineering</i></p>
+<br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sammedsc45/sammedsc45/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sammedsc45/sammedsc45/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/sammedsc45/sammedsc45/output/github-contribution-grid-snake.svg">
-  </picture>
+<img src="https://img.shields.io/badge/SKILLS-238636?style=for-the-badge" alt="Skills">
+</div>
+
+<div align="center">
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <b>☁️ Cloud</b><br><br>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS">
+      <img src="https://img.shields.io/badge/VPC-232F3E?style=flat-square" alt="VPC">
+      <img src="https://img.shields.io/badge/Transit_Gateway-232F3E?style=flat-square" alt="Transit Gateway">
+      <img src="https://img.shields.io/badge/NLB-232F3E?style=flat-square" alt="NLB">
+      <img src="https://img.shields.io/badge/Route_53-232F3E?style=flat-square" alt="Route 53">
+      <img src="https://img.shields.io/badge/S3-232F3E?style=flat-square" alt="S3">
+      <img src="https://img.shields.io/badge/VMware_to_AWS_MGN-FF9900?style=flat-square" alt="VMware to AWS MGN">
+    </td>
+    <td align="center" valign="top" width="25%">
+      <b>⎈ Kubernetes</b><br><br>
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/Talos_Linux-FF6A00?style=flat-square" alt="Talos Linux">
+      <img src="https://img.shields.io/badge/Sidero_Omni-6F42C1?style=flat-square" alt="Sidero Omni">
+      <img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white" alt="OpenShift">
+      <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" alt="Helm">
+      <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD">
+    </td>
+    <td align="center" valign="top" width="25%">
+      <b>🌐 Networking</b><br><br>
+      <img src="https://img.shields.io/badge/Cilium-F8C517?style=flat-square&logo=cilium&logoColor=black" alt="Cilium">
+      <img src="https://img.shields.io/badge/eBPF-F8C517?style=flat-square" alt="eBPF">
+      <img src="https://img.shields.io/badge/VXLAN-F8C517?style=flat-square" alt="VXLAN">
+      <img src="https://img.shields.io/badge/Multus-555555?style=flat-square" alt="Multus">
+      <img src="https://img.shields.io/badge/macvlan-555555?style=flat-square" alt="macvlan">
+      <img src="https://img.shields.io/badge/IPsec-555555?style=flat-square" alt="IPsec">
+      <img src="https://img.shields.io/badge/mTLS-555555?style=flat-square" alt="mTLS">
+      <img src="https://img.shields.io/badge/SPIRE-555555?style=flat-square" alt="SPIRE">
+      <img src="https://img.shields.io/badge/CoreDNS-555555?style=flat-square" alt="CoreDNS">
+    </td>
+    <td align="center" valign="top" width="25%">
+      <b>🛠 IaC and Automation</b><br><br>
+      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+      <img src="https://img.shields.io/badge/Pulumi-8A3FFC?style=flat-square&logo=pulumi&logoColor=white" alt="Pulumi">
+      <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="25%">
+      <b>📡 Telecom and 5G</b><br><br>
+      <img src="https://img.shields.io/badge/Open5GS-0A7EA4?style=flat-square" alt="Open5GS">
+      <img src="https://img.shields.io/badge/OAI-0A7EA4?style=flat-square" alt="OAI">
+      <img src="https://img.shields.io/badge/Free5GC-0A7EA4?style=flat-square" alt="Free5GC">
+      <img src="https://img.shields.io/badge/UERANSIM-0A7EA4?style=flat-square" alt="UERANSIM">
+      <img src="https://img.shields.io/badge/srsRAN-0A7EA4?style=flat-square" alt="srsRAN">
+      <img src="https://img.shields.io/badge/AMF_SMF_UPF-0A7EA4?style=flat-square" alt="AMF, SMF, UPF">
+    </td>
+    <td align="center" valign="top" width="25%">
+      <b>🏗 Infrastructure</b><br><br>
+      <img src="https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white" alt="OpenStack">
+      <img src="https://img.shields.io/badge/Ceph-EF5C55?style=flat-square" alt="Ceph">
+      <img src="https://img.shields.io/badge/OVN-555555?style=flat-square" alt="OVN">
+      <img src="https://img.shields.io/badge/RustFS-555555?style=flat-square" alt="RustFS">
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+    </td>
+    <td align="center" valign="top" width="25%">
+      <b>🐍 Backend and Data</b><br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+      <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
+      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
+    </td>
+    <td align="center" valign="top" width="25%">
+      <b>🔐 Security</b><br><br>
+      <img src="https://img.shields.io/badge/Zero_Trust-238636?style=flat-square" alt="Zero Trust">
+      <img src="https://img.shields.io/badge/RBAC-238636?style=flat-square" alt="RBAC">
+      <img src="https://img.shields.io/badge/OIDC-238636?style=flat-square" alt="OIDC">
+      <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square" alt="Keycloak">
+      <img src="https://img.shields.io/badge/Dex-6E5494?style=flat-square" alt="Dex">
+      <img src="https://img.shields.io/badge/Hubble-F8C517?style=flat-square" alt="Hubble">
+    </td>
+  </tr>
+</table>
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/PROJECTS-8957e5?style=for-the-badge" alt="Projects">
+</div>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h3>🏗 Hybrid cloud-to-edge Kubernetes platform</h3>
+      Designed a three-VPC hybrid architecture and built the Talos Kubernetes foundation for it: cloud-hosted control planes, bare-metal and EC2 workers, Cilium VXLAN networking, cross-account AWS networking, RustFS object storage and Argo CD in HA mode. Rebuilt a full cluster from scratch in <b>1 hour 45 minutes</b> after a CIDR conflict.<br><br>
+      <img src="https://img.shields.io/badge/Talos-FF6A00?style=flat-square" alt="Talos">
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/Cilium-F8C517?style=flat-square&logo=cilium&logoColor=black" alt="Cilium">
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS">
+      <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD">
+      <img src="https://img.shields.io/badge/Pulumi-8A3FFC?style=flat-square&logo=pulumi&logoColor=white" alt="Pulumi">
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h3>⚙️ Kubernetes Cluster Automation</h3>
+      <i>In progress</i><br><br>
+      Installer-style automation that turns bare-metal or VM nodes into a working cluster through one CLI: install, deploy, verify and reset. The pipeline covers node preparation, control-plane init, worker join, kubeconfig handoff and add-ons. Includes preflight checks, and secrets stay in a gitignored directory.<br><br>
+      <img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
+      <img src="https://img.shields.io/badge/kubeadm-326CE5?style=flat-square" alt="kubeadm">
+      <img src="https://img.shields.io/badge/Cilium-F8C517?style=flat-square&logo=cilium&logoColor=black" alt="Cilium">
+      <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" alt="Argo CD">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="left">
+      <h3>📡 5G Core on Open5GS</h3>
+      Deployed the Open5GS 2.7.2 standalone 5G core from source, with all core network functions and a MongoDB subscriber database. Validated PDU sessions with UERANSIM, and deployed Open5GS, OAI and Free5GC on Kubernetes and OpenShift, tested with Keysight and srsRAN.<br><br>
+      <img src="https://img.shields.io/badge/Open5GS-0A7EA4?style=flat-square" alt="Open5GS">
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
+      <img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white" alt="OpenShift">
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+      <img src="https://img.shields.io/badge/UERANSIM-0A7EA4?style=flat-square" alt="UERANSIM">
+    </td>
+    <td width="50%" valign="top" align="left">
+      <h3>🖥 Talos HA Kubernetes on OpenStack</h3>
+      <i>Lab env</i><br><br>
+      Five-node Talos cluster (3 control-plane, 2 worker) on OpenStack Sunbeam, with self-hosted Sidero Omni and Dex OIDC. Resolved a Flannel and Calico CNI conflict and recovered CoreDNS from a crash loop after the CNI migration.<br><br>
+      <img src="https://img.shields.io/badge/Talos-FF6A00?style=flat-square" alt="Talos">
+      <img src="https://img.shields.io/badge/Omni-6F42C1?style=flat-square" alt="Omni">
+      <img src="https://img.shields.io/badge/OpenStack-ED1944?style=flat-square&logo=openstack&logoColor=white" alt="OpenStack">
+      <img src="https://img.shields.io/badge/Calico-F76B1C?style=flat-square" alt="Calico">
+      <img src="https://img.shields.io/badge/Traefik-24A1C1?style=flat-square" alt="Traefik">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" valign="top" align="left">
+      <h3>🔍 Centralized RBAC Security Auditing Platform</h3>
+      Enterprise RBAC auditing platform with Keycloak OIDC/JWT authentication, REST audit APIs behind an API gateway, Airflow DAGs for compliance checks, and Kafka for real-time breach alerting.<br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+      <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Airflow">
+      <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka">
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+      <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square" alt="Keycloak">
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+- **Weekly Telecom Churn Detection System:** Airflow-orchestrated churn prediction behind a Flask API, containerised with Nginx and systemd. `Python` `Flask` `Airflow` `Docker`
+- **Multi-Threaded Chat Server:** C server using POSIX threads and a thread pool, debugged with GDB and Valgrind, run as a systemd service. `C` `Linux`
+- **Decentralized Voting System:** Solidity smart contracts with a Next.js front end, MongoDB for off-chain data and Web3.js. `Solidity` `Next.js` `MongoDB`
+
+</details>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/EXPERIENCE-f0883e?style=for-the-badge" alt="Experience">
+</div>
+
+### Cloud and Platform Engineer
+**Enterprise telecom and cloud engineering** · Bengaluru · *Dec 2024 to present*
+
+- 🚀 Led a VMware to AWS migration of a 5G core using AWS MGN: zero-downtime cutover, **92% infrastructure cost reduction**
+- 🏗 Deployed production OpenStack (Sunbeam): Kubernetes control plane, bare-metal compute, Ceph and OVN SDN
+- 📈 Built monitoring and self-healing for 20+ OpenStack services
+- 🔐 Designed a Zero Trust architecture: Cilium, SPIRE, mTLS, workload identity and Hubble observability
+- 📡 Deployed 5G core stacks on Kubernetes and OpenShift; validated PDU sessions with UERANSIM, Keysight and srsRAN
+- 🔍 Engineered a centralized RBAC audit platform (Flask, MongoDB, Airflow, Kafka)
+- 🤝 Worked with partner teams on VMware to OpenStack and AWS cloud work
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/EDUCATION_%26_CERTIFICATIONS-db61a2?style=for-the-badge" alt="Education and Certifications">
+</div>
+
+<div align="center">
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <b>🎓 Education</b><br><br>
+      <img src="https://img.shields.io/badge/B.E._Computer_Science_Engineering-2024-1877F2?style=flat-square" alt="B.E. Computer Science Engineering, 2024">
+    </td>
+    <td align="center" valign="top" width="50%">
+      <b>🏅 Certifications</b><br><br>
+      <img src="https://img.shields.io/badge/AWS_Certified_Cloud_Practitioner-2025-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner, 2025">
+    </td>
+  </tr>
+</table>
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://img.shields.io/badge/CONNECT-0d1117?style=for-the-badge" alt="Connect">
+</div>
+
+<div align="center">
+<a href="https://www.linkedin.com/in/sammed-chougule"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/sammedsc45"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://x.com/adevopsboy"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+<a href="mailto:sammedscofficial@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</div>
+
+<div align="center">
+<sub><i>Open to roles in cloud architecture, platform engineering, SRE and telecom network engineering.</i></sub>
 </div>
