@@ -7,7 +7,6 @@
 <br>
 
 <img src="https://img.shields.io/badge/Bengaluru%2C_India-238636?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India">
-<img src="https://img.shields.io/badge/Open_to_remote-8957e5?style=for-the-badge" alt="Open to remote">
 
 </div>
 
