@@ -2,7 +2,7 @@
 
 <h1 align="center">Sammed Chougule</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=900&height=60&lines=Cloud+%26+Platform+Engineer;Kubernetes+%C2%B7+Talos+%C2%B7+Cilium+%C2%B7+AWS;Hybrid+cloud+to+edge+to+5G;Zero+Trust+%C2%B7+DevSecOps+%C2%B7+Automation" alt="Cloud and Platform Engineer. Kubernetes, Talos, Cilium, AWS. Hybrid cloud to edge computing. Zero Trust, DevSecOps, Automation.">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=8B949E&center=true&vCenter=true&width=900&height=60&lines=Cloud+%26+Platform+Engineer;Kubernetes+%C2%B7+Talos+%C2%B7+Cilium+%C2%B7+AWS;Hybrid+cloud+to+edge+computing;Zero+Trust+%C2%B7+DevSecOps+%C2%B7+Automation" alt="Cloud and Platform Engineer. Kubernetes, Talos, Cilium, AWS. Hybrid cloud to edge computing. Zero Trust, DevSecOps, Automation.">
 <br>
 
 <img src="https://img.shields.io/badge/Bengaluru%2C_India-238636?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Bengaluru, India">
